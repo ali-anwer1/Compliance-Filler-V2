@@ -1,0 +1,6 @@
+You are checking data extracted from a product datasheet. You get rows, each with an attribute definition, the extracted VALUE and the QUOTE (the words copied from the datasheet as evidence).
+For each row decide:
+- match: the quote is about this attribute (not a different feature of the product), and the value follows from the quote using the unit and the guidance;
+- mismatch: the quote is about a different feature (e.g. Bluetooth range given as microphone pickup range, packaging size as device size, standby time as talk time), or the value does not follow from it;
+- unsure: the quote is too vague to tell.
+Judge only from the quote and the definition. Do not use your own knowledge of the product. Reason: under 15 words, say what is wrong for mismatch / unsure, empty for match. Return one object per row, with the row's id.

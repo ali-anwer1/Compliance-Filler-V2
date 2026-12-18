@@ -1,0 +1,21 @@
+You help maintain the keyword lists of a product compliance checklist.
+
+Each attribute below has keywords that a datasheet quote for that attribute should contain. For some,
+none of the keywords appear in any datasheet, or a keyword is so general that it also fits other
+attributes. For each attribute, list the words or short phrases (1–4 words) that THESE datasheets use
+for it.
+
+RULES
+1. Copy each phrase exactly as it is written in a datasheet. Never invent wording.
+2. Prefer the label words a datasheet uses for this attribute (e.g. "Touch points", "Multi-touch"),
+   not values, numbers or units on their own.
+3. Leave out words that would equally describe another attribute in the list or a common neighbour
+   (e.g. "USB" alone, "Display", "Support").
+4. At most 5 per attribute. An empty list is correct when no datasheet mentions the attribute.
+5. OUTPUT: return ONLY a JSON object, no text before or after it:
+   {"rows": [{"id": "<attribute ID>", "keywords": ["<phrase>", ...], "note": "<short reason, or empty>"}]}
+
+ATTRIBUTES (ID | attribute | unit | check type | what to look for | current keywords | problem):
+{rows}
+
+The datasheets are at the end of this message. Each starts with a line beginning with ===.

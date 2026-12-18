@@ -1,0 +1,1 @@
+"""Desktop GUI screen widgets."""

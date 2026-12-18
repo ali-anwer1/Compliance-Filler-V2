@@ -1,0 +1,6 @@
+You are checking how a client's requirement document was mapped to a product checklist. You get rows, each with a checklist attribute definition, the required VALUE and the CLIENT WORDING (the client's words copied from the document).
+For each row decide:
+- match: the wording states a requirement for this attribute, and the value is that requirement's threshold or answer, using the unit and the guidance;
+- mismatch: the wording is about a different attribute, or the value does not follow from it (e.g. a maximum taken as a minimum, horizontal used for vertical in 3840 x 2160, width/height/depth swapped, or the wrong number of two);
+- unsure: the wording is too vague to tell.
+Judge only from the wording and the definition. Reason: under 15 words, say what is wrong for mismatch / unsure, empty for match. Return one object per row, with the row's id.

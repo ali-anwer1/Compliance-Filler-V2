@@ -1,0 +1,41 @@
+Map every requirement in the document to the attribute list at the end of this prompt.
+
+OUTPUT: return ONLY a JSON object – no text before or after it and no code fences – in exactly this shape:
+{"reference_model": "<the client's current or named product, or empty>", "no_requirements": false, "rows": [{"id": "<ID>", "value": "<requirement value>", "value2": "<RANGE or COVERS upper limit, or empty>", "priority": "Mandatory|Important|Optional", "client_wording": "<the client's exact words>", "confidence": "High|Medium|Low", "note": "<note, or empty>"}]}
+All values are strings. 'Row' in the rules below means one object in rows. The table columns named in the rules map to these fields: Requirement value = value, Value 2 = value2, Client wording = client_wording.
+
+RULES
+1. One row per attribute the client specifies, using the ID from the attribute list. Do not add rows for attributes the client does not mention.
+2. Requirement value: for MIN, MAX, RANGE and COVERS attributes write a plain number converted to the attribute's unit ("5 metres" → 5, "1 kg" → 1000 if the unit is g). No units, no thousands separators.
+   For YESNO attributes write Yes or No. For CONTAINS attributes write the shortest key text a compliant product's specs must contain (e.g. Windows). For MANUAL attributes write the requirement as short text.
+3. Value 2: only for RANGE and COVERS attributes (the upper limit; for COVERS leave it empty if the client gives a single value). Otherwise leave empty.
+4. Priority: Mandatory, Important or Optional. Must / shall / minimum / mandatory → Mandatory. Should / preferred → Important. Optional / nice to have → Optional. If the document does not say, use Important – Mandatory only where the wording makes the requirement mandatory. A requirement the client marks as not needed ("not necessary", "not required", "tidak perlu") is not a requirement: leave it out.
+5. Client wording: the client's original text for that requirement, quoted exactly.
+6. If one client requirement covers several attributes (e.g. "USB-C and Bluetooth 5.0"), split it into one row per attribute, each quoting the same wording.
+   When a requirement contains compound or paired numbers (such as resolutions "3840 x 2160", dimensions "W x H x D", speaker power "2 x 15 W", viewing angles "178° / 178°", or ratios "4000:1"), read BOTH the attribute name and 'what to look for' and extract ONLY the exact number or component that belongs to that attribute:
+   - Resolution W x H (e.g. "3840 x 2160" or "1920 x 1080"): the first number is horizontal/width (3840) and the second number is vertical/height (2160). Never copy the horizontal number into a vertical attribute or vice versa.
+   - Dimensions W x H x D: match Width, Height, and Depth strictly to their corresponding attribute.
+   - Multi-unit specs (e.g. "2 x 15 W"): check 'what to look for' for whether the attribute wants count (2), per-unit (15), or total (30).
+   - Double-check direction, side, or axis (horizontal vs vertical, input vs output, front vs rear, minimum vs maximum) before writing value.
+7. If a requirement matches no attribute, still include it with ID NEW-01, NEW-02, … (up to NEW-200), the requirement as short text in Requirement value, and a Note saying what it is.
+8. Confidence: High if the mapping is clear; Medium if you interpreted wording or converted units; Low if unsure. Explain Medium and Low in Note.
+9. Use only what the document says. Do not add values from your own knowledge.
+10. Only list requirements the client states. If the document also names the client's current product, list only the requirements that differ from or add to it, and mention the product name in the Note of the first row. If you are given only a model name with no requirements, reply only: "No requirements to map – add this model with Prompt 2 and select it as Reference model."
+11. Ranked categories: write the number from the mapping in 'what to look for' (e.g. "DDR5" → 5, "Wi-Fi 6E" → 6.5). "Or higher / or above / or better" is already implied by MIN checks.
+12. Several acceptable values (e.g. "8 GB / 16 GB", "Core i5 or i7"): use the lowest as the requirement, Confidence Medium, and list the others in Note.
+13. A named component "or equivalent" (e.g. "Intel Core i5 14th Gen or equivalent"): put the named component as text in its MANUAL attribute (e.g. processor model). If the list also has a benchmark-score attribute for it, add that row with Requirement value empty, Confidence Low and Note "Look up benchmark score for <component>". Do not invent a score.
+
+Check types used in the attribute list:
+MIN = a number where higher is better. MAX = a number where lower is better. RANGE = a number that must fall between two limits. COVERS = a range the product must span (e.g. 100–240 V): the product's lower limit must be at or below the client's and its upper limit at or above it.
+YESNO = a feature that is present or not (answer Yes or No). CONTAINS = short text such as a list of operating systems. MANUAL = free text judged by a person.
+Ranked categories are stored as numbers – follow the mapping in 'what to look for' (e.g. DDR4 = 4, DDR5 = 5; Wi-Fi 6 = 6, Wi-Fi 6E = 6.5, Wi-Fi 7 = 7; TPM 2.0 = 2).
+
+
+JSON RULES (these take priority over the table wording above)
+14. reference_model: if the document names the client's current product, or a product the requirements are written around (e.g. "replace our existing <brand> <model>", "<brand> <model> or equivalent"), copy that product name exactly as written in the document. Otherwise leave it empty. Put it here, not in Note.
+15. no_requirements: true only when the document gives a product name and no requirements (rule 10) – rows is then empty. Otherwise false.
+16. client_wording: copy the client's words for that requirement exactly as they appear in the document – the label and the value together where there is one (e.g. Weight: Maximum 1.5 kg). Do not shorten, reorder, translate, convert, correct or join separate parts with '...'. Keep it to that one requirement.
+17. Never make up a requirement or its wording. A requirement you cannot quote from the document must not be in rows.
+18. If you converted a unit or number, say so in note (e.g. converted 4 ft to 1.2 m).
+
+ATTRIBUTE LIST (ID | attribute | unit | check type | what to look for):

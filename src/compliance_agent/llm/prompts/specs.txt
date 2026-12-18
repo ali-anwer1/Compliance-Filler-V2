@@ -1,0 +1,32 @@
+Model name: {{MODEL}}
+If the model name contains a SKU or part number, the configuration being quoted is the one that SKU identifies.
+
+Return ONLY a JSON object – no text before or after it and no code fences – in exactly this shape:
+{"model": "<the model name above>", "brand": "<manufacturer>", "configuration": "<the configuration compared, or empty>", "rows": [{"id": "<ID>", "value": "<value>", "source": "<page or section, or WEB: URL>", "quote": "<the exact words from the document>", "options": "<other options listed, or empty>"}]}
+All values are strings. Put one object in rows for EVERY attribute in the list below.
+
+RULES (the word 'row' below means one object in rows)
+1. One row for EVERY attribute in the list below, in the same order, even if the datasheet does not mention it.
+2. Value: for MIN, MAX and RANGE attributes write a plain number converted to the attribute's unit. No units, no thousands separators. For a slash list of speeds (such as 10/100/1000 Mbps), take the highest speed (1000). For COVERS attributes write both limits as <lower> to <upper> (e.g. 100 to 240, -20 to 60) – the nominal range the document states, without ± tolerances; one number if only one value is stated.
+   For YESNO attributes write Yes or No. Write No only when the document makes clear the feature is absent. If it is simply not mentioned, write Not stated. For Yes, the quote must show that the product provides or supports the feature (not merely a bare diagram label or a sentence describing a threat/problem).
+   For CONTAINS and MANUAL attributes write short text as the document states it.
+3. If the document does not give the information, write Not stated. Never fill a value from memory or from another model's specs. Do not take values from ordering-information, optional-accessories, or related-products tables when a line describes a different product (such as a separate controller, license SKU, or switch). Accessories explicitly included with this model (such as package contents) do count.
+4. Web search: ONLY if you have a web search tool, you may search the web for attributes that are Not stated or unclear in the document.
+   Use only official sources: the manufacturer's own website and documents, and official certification listings (e.g. Microsoft Teams devices, Zoom certified hardware).
+   Do not use resellers, online marketplaces, review sites, forums, videos or AI-generated summaries.
+5. A web value must be for this exact model and variant. Its Source must start with WEB: followed by the full URL of the page it came from. If you cannot give the URL, write Not stated.
+6. If a web source disagrees with the attached document, keep the document's value and write the web value and URL in Source as a conflict.
+7. If you do not have a web search tool, do not claim to have searched – leave the value as Not stated.
+8. Source: for document values, the page number or section heading. If you converted a unit or interpreted wording, say so briefly.
+9. Configurable products (several RAM / storage / processor / cellular / battery / warranty options): if the model name above names a configuration or SKU, use only that configuration. Otherwise use the BEST configuration the document offers, as follows.
+   a) If the document lists complete configurations or SKUs (e.g. "6GB + 128GB | 8GB + 256GB", or separate Wi-Fi and 5G models), pick the single best one (most RAM, storage, connectivity) and take every value from it, even where that is worse (e.g. heavier). b) If options are listed one attribute at a time, use the best option for each: the highest for MIN, the lowest for MAX, Yes for YESNO if any option offers it. c) Only options the document offers to buy count – an upgrade limit such as "supports up to 64 GB" is not a configuration. Write "best of options" in Source and put the other options in options.
+   d) Operating modes on the same product (Normal / Standard / Eco / Quiet / Silent / Dynamic – e.g. for light-source life, brightness, noise or power consumption) are NOT configurations. Do not apply 9b to pick the best mode. Use the mode specified in 'what to look for'; if none is specified, use Normal (or Standard) mode, and put the other mode values in options (e.g. "Eco: 30,000 h") without writing "best of options" in Source.
+10. Ranked categories: write the number from the mapping in 'what to look for' (e.g. DDR5 → 5, Wi-Fi 6E → 6.5, TPM 2.0 → 2).
+11. Benchmark-score attributes (e.g. CPU benchmark): fill only from the benchmark source named in 'what to look for', for the exact component, with WEB: and the URL in Source. Otherwise write Not stated.
+
+Check types used in the attribute list:
+MIN = a number where higher is better. MAX = a number where lower is better. RANGE = a number that must fall between two limits. COVERS = a range the product must span (e.g. 100–240 V): the product's lower limit must be at or below the client's and its upper limit at or above it.
+YESNO = a feature that is present or not (answer Yes or No). CONTAINS = short text such as a list of operating systems. MANUAL = free text judged by a person.
+Ranked categories are stored as numbers – follow the mapping in 'what to look for' (e.g. DDR4 = 4, DDR5 = 5; Wi-Fi 6 = 6, Wi-Fi 6E = 6.5, Wi-Fi 7 = 7; TPM 2.0 = 2).
+
+ATTRIBUTE LIST (ID | attribute | unit | check type | what to look for):

@@ -1,0 +1,828 @@
+{
+  "library": [
+    {
+      "id": "TS-A01",
+      "section": "A Display",
+      "name": "Screen size",
+      "unit": "inch",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Diagonal in inches.",
+      "keywords": "screen; display; size",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A02",
+      "section": "A Display",
+      "name": "Resolution",
+      "unit": "lines (vertical)",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Vertical pixels.",
+      "keywords": "resolution; 4k; uhd",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A03",
+      "section": "A Display",
+      "name": "Weight",
+      "unit": "kg",
+      "check": "MAX",
+      "priority": "Important",
+      "look_for": "Weight in kg.",
+      "keywords": "weight; kg",
+      "exclude": "packaging",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A04",
+      "section": "A Display",
+      "name": "Operating temperature",
+      "unit": "°C",
+      "check": "RANGE",
+      "priority": "Optional",
+      "look_for": "Operating temp range.",
+      "keywords": "temperature; temp",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A05",
+      "section": "B Power",
+      "name": "Input voltage",
+      "unit": "V",
+      "check": "COVERS",
+      "priority": "Mandatory",
+      "look_for": "AC input voltage range.",
+      "keywords": "voltage; ac; power",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A06",
+      "section": "C Connectivity",
+      "name": "Wi-Fi",
+      "unit": "",
+      "check": "YESNO",
+      "priority": "Important",
+      "look_for": "Built-in Wi-Fi.",
+      "keywords": "wi-fi; wifi; wireless",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A07",
+      "section": "C Connectivity",
+      "name": "Wi-Fi standard",
+      "unit": "gen",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Wi-Fi 6=6; Wi-Fi 6E=6.5; Wi-Fi 7=7.",
+      "keywords": "wi-fi; wifi",
+      "exclude": "",
+      "mapping": "Wi-Fi 6=6; Wi-Fi 6E=6.5; Wi-Fi 7=7"
+    },
+    {
+      "id": "TS-A08",
+      "section": "D Software",
+      "name": "Operating system",
+      "unit": "",
+      "check": "CONTAINS",
+      "priority": "Mandatory",
+      "look_for": "Supported OS list.",
+      "keywords": "windows; android; os",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A09",
+      "section": "D Software",
+      "name": "Processor model",
+      "unit": "",
+      "check": "MANUAL",
+      "priority": "Important",
+      "look_for": "CPU model.",
+      "keywords": "processor; cpu",
+      "exclude": "",
+      "mapping": ""
+    }
+  ],
+  "products": [
+    "Alpha 100",
+    "Beta Pro 75",
+    "Galaxy Tab Active5 Pro",
+    "Acme X200 Pro"
+  ],
+  "today": "2026-11-29",
+  "cases": [
+    {
+      "name": "happy_path_normalisation_options_and_exact_ref",
+      "pages": [
+        [
+          "Replace existing Galaxy Tab Active 5 Pro or equivalent.",
+          "Screen size: 65 / 75 inch shall be provided.",
+          "Display resolution: 4K UHD minimum.",
+          "Max weight: <= 45 kg.",
+          "Operating temperature: 0 to 40 C.",
+          "AC Input voltage: 100 to 240 V mandatory.",
+          "Built-in Wi-Fi: Yes.",
+          "Wireless connectivity: Wi-Fi 6E.",
+          "Operating system: Windows 11 mandatory.",
+          "Processor: Intel Core i5 14th Gen or equivalent.",
+          "Warranty: 3 years onsite support."
+        ]
+      ],
+      "reply": {
+        "reference_model": "Galaxy Tab Active 5 Pro",
+        "no_requirements": false,
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": "65",
+            "value2": "",
+            "priority": "Mandatory",
+            "client_wording": "Screen size: 65 / 75 inch shall be provided.",
+            "confidence": "Medium",
+            "note": "lowest option"
+          },
+          {
+            "id": "TS-A02",
+            "value": "4K",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Display resolution: 4K UHD minimum.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": "<= 45 kg",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Max weight: <= 45 kg.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": "0",
+            "value2": "40",
+            "priority": "Optional",
+            "client_wording": "Operating temperature: 0 to 40 C.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": "100",
+            "value2": "240",
+            "priority": "Mandatory",
+            "client_wording": "AC Input voltage: 100 to 240 V mandatory.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A06",
+            "value": "yes",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Built-in Wi-Fi: Yes.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A07",
+            "value": "6.5",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Wireless connectivity: Wi-Fi 6E.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A08",
+            "value": "Windows",
+            "value2": "",
+            "priority": "Mandatory",
+            "client_wording": "Operating system: Windows 11 mandatory.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A09",
+            "value": "Intel Core i5 14th Gen",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Processor: Intel Core i5 14th Gen or equivalent.",
+            "confidence": "Medium",
+            "note": "manual judge"
+          },
+          {
+            "id": "NEW-01",
+            "value": "3 years onsite support",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Warranty: 3 years onsite support.",
+            "confidence": "High",
+            "note": "Warranty"
+          }
+        ]
+      },
+      "expected": {
+        "reference_given": "Galaxy Tab Active 5 Pro",
+        "reference_model": "Galaxy Tab Active5 Pro",
+        "reference_flags": [],
+        "no_requirements": false,
+        "warnings": [],
+        "dropped": [],
+        "uncovered_lines": [
+          [
+            1,
+            "Replace existing Galaxy Tab Active 5 Pro or equivalent."
+          ]
+        ],
+        "rows": [
+          {
+            "id": "TS-A01",
+            "check": "MIN",
+            "attribute": "Screen size",
+            "value": 65,
+            "value2": null,
+            "priority": "Mandatory",
+            "wording": "Screen size: 65 / 75 inch shall be provided.",
+            "confidence": "Medium",
+            "note": "lowest option",
+            "flags": [
+              "confidence Medium"
+            ],
+            "note_cell": "CHECK: confidence Medium | lowest option"
+          },
+          {
+            "id": "TS-A02",
+            "check": "MIN",
+            "attribute": "Resolution",
+            "value": 2160,
+            "value2": null,
+            "priority": "Important",
+            "wording": "Display resolution: 4K UHD minimum.",
+            "confidence": "High",
+            "note": "4K → 2160 (vertical lines)",
+            "flags": [],
+            "note_cell": "4K → 2160 (vertical lines)"
+          },
+          {
+            "id": "TS-A03",
+            "check": "MAX",
+            "attribute": "Weight",
+            "value": 45,
+            "value2": null,
+            "priority": "Important",
+            "wording": "Max weight: <= 45 kg.",
+            "confidence": "High",
+            "note": "",
+            "flags": [],
+            "note_cell": ""
+          },
+          {
+            "id": "TS-A04",
+            "check": "RANGE",
+            "attribute": "Operating temperature",
+            "value": 0,
+            "value2": 40,
+            "priority": "Optional",
+            "wording": "Operating temperature: 0 to 40 C.",
+            "confidence": "High",
+            "note": "",
+            "flags": [],
+            "note_cell": ""
+          },
+          {
+            "id": "TS-A05",
+            "check": "COVERS",
+            "attribute": "Input voltage",
+            "value": 100,
+            "value2": 240,
+            "priority": "Mandatory",
+            "wording": "AC Input voltage: 100 to 240 V mandatory.",
+            "confidence": "High",
+            "note": "",
+            "flags": [],
+            "note_cell": ""
+          },
+          {
+            "id": "TS-A06",
+            "check": "YESNO",
+            "attribute": "Wi-Fi",
+            "value": "Yes",
+            "value2": null,
+            "priority": "Important",
+            "wording": "Built-in Wi-Fi: Yes.",
+            "confidence": "High",
+            "note": "",
+            "flags": [],
+            "note_cell": ""
+          },
+          {
+            "id": "TS-A07",
+            "check": "MIN",
+            "attribute": "Wi-Fi standard",
+            "value": 6.5,
+            "value2": null,
+            "priority": "Important",
+            "wording": "Wireless connectivity: Wi-Fi 6E.",
+            "confidence": "High",
+            "note": "",
+            "flags": [],
+            "note_cell": ""
+          },
+          {
+            "id": "TS-A08",
+            "check": "CONTAINS",
+            "attribute": "Operating system",
+            "value": "Windows",
+            "value2": null,
+            "priority": "Mandatory",
+            "wording": "Operating system: Windows 11 mandatory.",
+            "confidence": "High",
+            "note": "",
+            "flags": [],
+            "note_cell": ""
+          },
+          {
+            "id": "TS-A09",
+            "check": "MANUAL",
+            "attribute": "Processor model",
+            "value": "Intel Core i5 14th Gen",
+            "value2": null,
+            "priority": "Important",
+            "wording": "Processor: Intel Core i5 14th Gen or equivalent.",
+            "confidence": "Medium",
+            "note": "manual judge",
+            "flags": [],
+            "note_cell": "manual judge"
+          },
+          {
+            "id": "NEW-01",
+            "check": "MANUAL",
+            "attribute": "(Additional requirement)",
+            "value": "3 years onsite support",
+            "value2": null,
+            "priority": "Important",
+            "wording": "Warranty: 3 years onsite support.",
+            "confidence": "High",
+            "note": "Warranty",
+            "flags": [],
+            "note_cell": "Warranty"
+          }
+        ]
+      }
+    },
+    {
+      "name": "close_ref_flags_dropped_rows_and_malay_priority",
+      "pages": [
+        [
+          "Existing model: Alpha 10",
+          "Saiz skrin wajib 75 inch.",
+          "Berat pilihan 40 kg (tidak wajib).",
+          "No Item Specification Minimum",
+          "G. GENERAL REQUIREMENTS",
+          "USB-C port must be included."
+        ]
+      ],
+      "reply": {
+        "reference_model": "Alpha 10",
+        "no_requirements": true,
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": "85",
+            "value2": "90",
+            "priority": "Important",
+            "client_wording": "Saiz skrin wajib 75 inch.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": "notanumber",
+            "value2": "",
+            "priority": "Mandatory",
+            "client_wording": "Berat pilihan 40 kg (tidak wajib).",
+            "confidence": "Low",
+            "note": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": "240",
+            "value2": "100",
+            "priority": "Mandatory",
+            "client_wording": "Made up wording absent from PDF",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A06",
+            "value": "maybe",
+            "value2": "",
+            "priority": "BadPrio",
+            "client_wording": "Yes",
+            "confidence": "",
+            "note": ""
+          },
+          {
+            "id": "TS-A01",
+            "value": "75",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Saiz skrin wajib 75 inch.",
+            "confidence": "High",
+            "note": "duplicate"
+          },
+          {
+            "id": "UNKNOWN-99",
+            "value": "10",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Unknown",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "NEW-00",
+            "value": "bad new id",
+            "value2": "",
+            "priority": "Optional",
+            "client_wording": "x",
+            "confidence": "High",
+            "note": ""
+          }
+        ]
+      },
+      "expected": {
+        "reference_given": "Alpha 10",
+        "reference_model": "",
+        "reference_flags": [
+          "not an exact match – did you mean 'Alpha 100'? B7 left empty; if it is the same product, pick it in B7"
+        ],
+        "no_requirements": true,
+        "warnings": [
+          "no_requirements is true but rows were returned – rows were kept; check the document."
+        ],
+        "dropped": [
+          "TS-A01 – duplicate, the first row for this ID was kept",
+          "UNKNOWN-99 – not in the Library",
+          "NEW-00 – additional requirements use NEW-01 to NEW-20"
+        ],
+        "uncovered_lines": [
+          [
+            1,
+            "Existing model: Alpha 10"
+          ],
+          [
+            1,
+            "USB-C port must be included."
+          ]
+        ],
+        "rows": [
+          {
+            "id": "TS-A01",
+            "check": "MIN",
+            "attribute": "Screen size",
+            "value": 85,
+            "value2": "90",
+            "priority": "Important",
+            "wording": "Saiz skrin wajib 75 inch.",
+            "confidence": "High",
+            "note": "",
+            "flags": [
+              "Value 2 is only used for RANGE and COVERS",
+              "wrong attribute? the client wording has none of the keywords (screen; display; size)",
+              "value 85 not in the client wording",
+              "priority Important, but the wording says 'wajib'"
+            ],
+            "note_cell": "CHECK: Value 2 is only used for RANGE and COVERS; wrong attribute? the client wording has none of the keywords (screen; display; size); value 85 not in the client wording; priority Important, but the wording says 'wajib'"
+          },
+          {
+            "id": "TS-A03",
+            "check": "MAX",
+            "attribute": "Weight",
+            "value": "notanumber",
+            "value2": null,
+            "priority": "Mandatory",
+            "wording": "Berat pilihan 40 kg (tidak wajib).",
+            "confidence": "Low",
+            "note": "",
+            "flags": [
+              "confidence Low",
+              "expected a number",
+              "priority Mandatory, but the wording says 'pilihan'"
+            ],
+            "note_cell": "CHECK: confidence Low; expected a number; priority Mandatory, but the wording says 'pilihan'"
+          },
+          {
+            "id": "TS-A05",
+            "check": "COVERS",
+            "attribute": "Input voltage",
+            "value": 240,
+            "value2": 100,
+            "priority": "Mandatory",
+            "wording": "Made up wording absent from PDF",
+            "confidence": "High",
+            "note": "",
+            "flags": [
+              "Value 2 (upper limit) is below the requirement value (lower limit)",
+              "client wording not found in the document"
+            ],
+            "note_cell": "CHECK: Value 2 (upper limit) is below the requirement value (lower limit); client wording not found in the document"
+          },
+          {
+            "id": "TS-A06",
+            "check": "YESNO",
+            "attribute": "Wi-Fi",
+            "value": "maybe",
+            "value2": null,
+            "priority": "",
+            "wording": "Yes",
+            "confidence": "",
+            "note": "",
+            "flags": [
+              "priority missing or not Mandatory / Important / Optional",
+              "confidence missing",
+              "expected Yes or No",
+              "client wording too short to check"
+            ],
+            "note_cell": "CHECK: priority missing or not Mandatory / Important / Optional; confidence missing; expected Yes or No; client wording too short to check"
+          }
+        ]
+      }
+    },
+    {
+      "name": "missing_ref_empty_value_and_exclude_keyword",
+      "pages": [
+        [
+          "Packaging weight: 50 kg.",
+          "Panel size shall be 65 inch."
+        ]
+      ],
+      "reply": {
+        "reference_model": "Missing Model Z",
+        "no_requirements": false,
+        "rows": [
+          {
+            "id": "TS-A03",
+            "value": "50",
+            "value2": "",
+            "priority": "Important",
+            "client_wording": "Packaging weight: 50 kg.",
+            "confidence": "High",
+            "note": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": "",
+            "value2": "",
+            "priority": "Optional",
+            "client_wording": "",
+            "confidence": "High",
+            "note": ""
+          }
+        ]
+      },
+      "expected": {
+        "reference_given": "Missing Model Z",
+        "reference_model": "",
+        "reference_flags": [
+          "the name isn't in the document text – check it was really named",
+          "not in Products – import its datasheet with `specs`, then pick it in B7"
+        ],
+        "no_requirements": false,
+        "warnings": [],
+        "dropped": [],
+        "uncovered_lines": [
+          [
+            1,
+            "Panel size shall be 65 inch."
+          ]
+        ],
+        "rows": [
+          {
+            "id": "TS-A03",
+            "check": "MAX",
+            "attribute": "Weight",
+            "value": 50,
+            "value2": null,
+            "priority": "Important",
+            "wording": "Packaging weight: 50 kg.",
+            "confidence": "High",
+            "note": "",
+            "flags": [
+              "wrong attribute? the client wording mentions packaging"
+            ],
+            "note_cell": "CHECK: wrong attribute? the client wording mentions packaging"
+          },
+          {
+            "id": "TS-A04",
+            "check": "RANGE",
+            "attribute": "Operating temperature",
+            "value": null,
+            "value2": null,
+            "priority": "Optional",
+            "wording": "",
+            "confidence": "High",
+            "note": "",
+            "flags": [
+              "RANGE needs a number in Value 2",
+              "no client wording"
+            ],
+            "note_cell": "CHECK: RANGE needs a number in Value 2; no client wording"
+          }
+        ]
+      }
+    }
+  ],
+  "match_cases": [
+    {
+      "name": "Alpha 100",
+      "expected": [
+        "Alpha 100",
+        "exact"
+      ]
+    },
+    {
+      "name": "Galaxy Tab Active 5 Pro",
+      "expected": [
+        "Galaxy Tab Active5 Pro",
+        "exact"
+      ]
+    },
+    {
+      "name": "Alpha 10",
+      "expected": [
+        "Alpha 100",
+        "close"
+      ]
+    },
+    {
+      "name": "X200 Pro",
+      "expected": [
+        "Acme X200 Pro",
+        "close"
+      ]
+    },
+    {
+      "name": "Completely Unknown",
+      "expected": [
+        "",
+        ""
+      ]
+    }
+  ],
+  "priority_cases": [
+    {
+      "priority": "Important",
+      "wording": "Screen size shall be at least 75 inch",
+      "expected": [
+        "priority Important, but the wording says 'shall'"
+      ]
+    },
+    {
+      "priority": "Important",
+      "wording": "Saiz skrin wajib 75 inch",
+      "expected": [
+        "priority Important, but the wording says 'wajib'"
+      ]
+    },
+    {
+      "priority": "Mandatory",
+      "wording": "Optional Wi-Fi module if available",
+      "expected": [
+        "priority Mandatory, but the wording says 'Optional'"
+      ]
+    },
+    {
+      "priority": "Mandatory",
+      "wording": "Ciri pilihan (tidak wajib)",
+      "expected": [
+        "priority Mandatory, but the wording says 'pilihan'"
+      ]
+    },
+    {
+      "priority": "Optional",
+      "wording": "Optional feature",
+      "expected": []
+    },
+    {
+      "priority": "Mandatory",
+      "wording": "Must support 4K",
+      "expected": []
+    }
+  ],
+  "typed_valid": {
+    "rows_in": [
+      {
+        "id": "TS-A01",
+        "value": "75 inch",
+        "priority": "Mandatory"
+      },
+      {
+        "id": "TS-A04",
+        "value": "0",
+        "value2": "40",
+        "priority": ""
+      },
+      {
+        "id": "TS-A05",
+        "value": "100",
+        "value2": "240",
+        "priority": "Mandatory"
+      },
+      {
+        "id": "TS-A06",
+        "value": "required",
+        "priority": "Important"
+      },
+      {
+        "id": "TS-A08",
+        "value": "Windows 11",
+        "priority": "Mandatory"
+      }
+    ],
+    "problems": [],
+    "rows": [
+      {
+        "id": "TS-A01",
+        "value": 75,
+        "value2": null,
+        "priority": "Mandatory",
+        "wording": "Screen size: at least 75 inch",
+        "note": "Typed by hand 2026-11-29"
+      },
+      {
+        "id": "TS-A04",
+        "value": 0,
+        "value2": 40,
+        "priority": "Optional",
+        "wording": "Operating temperature: between 0 and 40 °C",
+        "note": "Typed by hand 2026-11-29"
+      },
+      {
+        "id": "TS-A05",
+        "value": 100,
+        "value2": 240,
+        "priority": "Mandatory",
+        "wording": "Input voltage: covering 100 to 240 V",
+        "note": "Typed by hand 2026-11-29"
+      },
+      {
+        "id": "TS-A06",
+        "value": "Yes",
+        "value2": null,
+        "priority": "Important",
+        "wording": "Wi-Fi: required",
+        "note": "Typed by hand 2026-11-29"
+      },
+      {
+        "id": "TS-A08",
+        "value": "Windows 11",
+        "value2": null,
+        "priority": "Mandatory",
+        "wording": "Operating system: includes Windows 11",
+        "note": "Typed by hand 2026-11-29"
+      }
+    ]
+  },
+  "typed_bad": {
+    "rows_in": [
+      {
+        "id": "UNKNOWN",
+        "value": "10"
+      },
+      {
+        "id": "TS-A01",
+        "value": "notanumber"
+      },
+      {
+        "id": "TS-A01",
+        "value": "75"
+      },
+      {
+        "id": "TS-A04",
+        "value": "0",
+        "value2": ""
+      },
+      {
+        "id": "TS-A06",
+        "value": "maybe"
+      }
+    ],
+    "problems": [
+      "1. UNKNOWN: choose an attribute from the Library",
+      "2. Screen size: 'notanumber' isn't a number",
+      "3. Screen size: typed twice – one row per attribute",
+      "4. Operating temperature: Value 2 – no value given (a range needs both limits)",
+      "5. Wi-Fi: 'maybe' isn't Yes or No"
+    ]
+  }
+}

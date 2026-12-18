@@ -1,0 +1,1607 @@
+{
+  "library": [
+    {
+      "id": "SB-A01",
+      "section": "Display",
+      "name": "Screen size",
+      "unit": "inch",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Diagonal"
+    },
+    {
+      "id": "SB-A02",
+      "section": "Display",
+      "name": "Weight",
+      "unit": "kg",
+      "check": "MAX",
+      "priority": "Important",
+      "look_for": "Weight"
+    },
+    {
+      "id": "SB-A03",
+      "section": "Display",
+      "name": "Operating temperature",
+      "unit": "C",
+      "check": "RANGE",
+      "priority": "Optional",
+      "look_for": "Temp"
+    },
+    {
+      "id": "SB-B01",
+      "section": "Power",
+      "name": "Input voltage",
+      "unit": "V",
+      "check": "COVERS",
+      "priority": "Mandatory",
+      "look_for": "AC voltage"
+    },
+    {
+      "id": "SB-C01",
+      "section": "Connectivity",
+      "name": "Wi-Fi",
+      "unit": "",
+      "check": "YESNO",
+      "priority": "Important",
+      "look_for": "Built-in Wi-Fi"
+    },
+    {
+      "id": "SB-C02",
+      "section": "Connectivity",
+      "name": "Legacy VGA",
+      "unit": "",
+      "check": "YESNO",
+      "priority": "Optional",
+      "look_for": "VGA port"
+    },
+    {
+      "id": "SB-D01",
+      "section": "Software",
+      "name": "Operating system",
+      "unit": "",
+      "check": "CONTAINS",
+      "priority": "Mandatory",
+      "look_for": "Supported OS"
+    },
+    {
+      "id": "SB-D02",
+      "section": "Software",
+      "name": "Processor",
+      "unit": "",
+      "check": "MANUAL",
+      "priority": "Important",
+      "look_for": "CPU model"
+    }
+  ],
+  "products": [
+    {
+      "model": "Alpha",
+      "brand": "Acme"
+    },
+    {
+      "model": "Beta",
+      "brand": "BetaCo"
+    },
+    {
+      "model": "Gamma",
+      "brand": "GammaCo"
+    },
+    {
+      "model": "Delta",
+      "brand": "DeltaCo"
+    }
+  ],
+  "specs": [
+    {
+      "model": "Alpha",
+      "id": "SB-A01",
+      "value": 86,
+      "review": "Auto"
+    },
+    {
+      "model": "Alpha",
+      "id": "SB-A02",
+      "value": 40,
+      "review": "OK"
+    },
+    {
+      "model": "Alpha",
+      "id": "SB-A03",
+      "value": 25,
+      "review": "Auto"
+    },
+    {
+      "model": "Alpha",
+      "id": "SB-B01",
+      "value": "90 to 264",
+      "review": "Auto"
+    },
+    {
+      "model": "Alpha",
+      "id": "SB-C01",
+      "value": "Yes",
+      "review": "Auto"
+    },
+    {
+      "model": "Alpha",
+      "id": "SB-C02",
+      "value": "Yes",
+      "review": "Auto"
+    },
+    {
+      "model": "Alpha",
+      "id": "SB-D01",
+      "value": "Windows 11 + Android 13",
+      "review": "Auto"
+    },
+    {
+      "model": "Alpha",
+      "id": "SB-D02",
+      "value": "Core i7",
+      "review": "Auto"
+    },
+    {
+      "model": "Beta",
+      "id": "SB-A01",
+      "value": 75,
+      "review": "Auto"
+    },
+    {
+      "model": "Beta",
+      "id": "SB-A02",
+      "value": 45,
+      "review": "Auto"
+    },
+    {
+      "model": "Beta",
+      "id": "SB-A03",
+      "value": 50,
+      "review": "Auto"
+    },
+    {
+      "model": "Beta",
+      "id": "SB-B01",
+      "value": "110 to 240",
+      "review": "Auto"
+    },
+    {
+      "model": "Beta",
+      "id": "SB-C01",
+      "value": "Not stated",
+      "review": "Auto"
+    },
+    {
+      "model": "Beta",
+      "id": "SB-C02",
+      "value": "No",
+      "review": "Auto"
+    },
+    {
+      "model": "Beta",
+      "id": "SB-D01",
+      "value": "Android 14",
+      "review": "Auto"
+    },
+    {
+      "model": "Beta",
+      "id": "SB-D02",
+      "value": "Core i5",
+      "review": "Auto"
+    },
+    {
+      "model": "Gamma",
+      "id": "SB-A01",
+      "value": 65,
+      "review": "Auto"
+    },
+    {
+      "model": "Gamma",
+      "id": "SB-A02",
+      "value": 38,
+      "review": "Auto"
+    },
+    {
+      "model": "Gamma",
+      "id": "SB-A03",
+      "value": 20,
+      "review": "Auto"
+    },
+    {
+      "model": "Gamma",
+      "id": "SB-B01",
+      "value": "120 to 230",
+      "review": "Auto"
+    },
+    {
+      "model": "Gamma",
+      "id": "SB-C01",
+      "value": "Not stated",
+      "review": "Auto"
+    },
+    {
+      "model": "Gamma",
+      "id": "SB-C02",
+      "value": "No",
+      "review": "Auto"
+    },
+    {
+      "model": "Gamma",
+      "id": "SB-D01",
+      "value": "Windows 10",
+      "review": "Auto"
+    },
+    {
+      "model": "Gamma",
+      "id": "SB-D02",
+      "value": "Core i3",
+      "review": "Auto"
+    },
+    {
+      "model": "Delta",
+      "id": "SB-A01",
+      "value": 75,
+      "review": "Auto"
+    },
+    {
+      "model": "Delta",
+      "id": "SB-A02",
+      "value": 42,
+      "review": "Auto"
+    },
+    {
+      "model": "Delta",
+      "id": "SB-A03",
+      "value": 22,
+      "review": "Auto"
+    },
+    {
+      "model": "Delta",
+      "id": "SB-B01",
+      "value": "100 to 240",
+      "review": "Auto"
+    },
+    {
+      "model": "Delta",
+      "id": "SB-C01",
+      "value": "Yes",
+      "review": "Auto"
+    },
+    {
+      "model": "Delta",
+      "id": "SB-C02",
+      "value": "No",
+      "review": "Auto"
+    },
+    {
+      "model": "Delta",
+      "id": "SB-D01",
+      "value": "Windows 11",
+      "review": "Auto"
+    },
+    {
+      "model": "Delta",
+      "id": "SB-D02",
+      "value": "Core i5",
+      "review": "Pending"
+    }
+  ],
+  "client_rows": [
+    {
+      "id": "SB-A01",
+      "value": 75,
+      "value2": "",
+      "priority": "Mandatory",
+      "wording": "Screen >= 75 inch"
+    },
+    {
+      "id": "SB-A03",
+      "value": 0,
+      "value2": 40,
+      "priority": "Optional",
+      "wording": "Temp 0 to 40 C"
+    },
+    {
+      "id": "SB-B01",
+      "value": 100,
+      "value2": 240,
+      "priority": "Mandatory",
+      "wording": "Voltage 100-240 V"
+    },
+    {
+      "id": "SB-C01",
+      "value": "Yes",
+      "value2": "",
+      "priority": "Mandatory",
+      "wording": "Wi-Fi required"
+    },
+    {
+      "id": "SB-D01",
+      "value": "Windows",
+      "value2": "",
+      "priority": "Mandatory",
+      "wording": "Windows OS"
+    },
+    {
+      "id": "SB-D02",
+      "value": "Core i5",
+      "value2": "",
+      "priority": "Important",
+      "wording": "CPU Core i5"
+    },
+    {
+      "id": "NEW-01",
+      "value": "3 years warranty",
+      "value2": "",
+      "priority": "Important",
+      "wording": "3 years warranty"
+    }
+  ],
+  "reference_model": "Delta",
+  "overrides": {
+    "Alpha": {
+      "NEW-01": "EQUIVALENT"
+    },
+    "Beta": {
+      "SB-D02": "CLARIFY",
+      "NEW-01": "N/A"
+    },
+    "Gamma": {
+      "SB-D01": "FAILS",
+      "NEW-01": "MEETS"
+    }
+  },
+  "rule_cases": [
+    {
+      "check": "MIN",
+      "j": 80,
+      "f": 75,
+      "g": "",
+      "source": "Client",
+      "expected": "EXCEEDS"
+    },
+    {
+      "check": "MIN",
+      "j": 75,
+      "f": 75,
+      "g": "",
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "MIN",
+      "j": 65,
+      "f": 75,
+      "g": "",
+      "source": "Client",
+      "expected": "FAILS"
+    },
+    {
+      "check": "MIN",
+      "j": "bad",
+      "f": 75,
+      "g": "",
+      "source": "Client",
+      "expected": "REVIEW"
+    },
+    {
+      "check": "MIN",
+      "j": "Not stated",
+      "f": 75,
+      "g": "",
+      "source": "Client",
+      "expected": "NOT STATED"
+    },
+    {
+      "check": "MIN",
+      "j": 80,
+      "f": "",
+      "g": "",
+      "source": "Client",
+      "expected": "—"
+    },
+    {
+      "check": "MAX",
+      "j": 1.2,
+      "f": 1.5,
+      "g": "",
+      "source": "Client",
+      "expected": "EXCEEDS"
+    },
+    {
+      "check": "MAX",
+      "j": 1.5,
+      "f": 1.5,
+      "g": "",
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "MAX",
+      "j": 2.0,
+      "f": 1.5,
+      "g": "",
+      "source": "Client",
+      "expected": "FAILS"
+    },
+    {
+      "check": "MAX",
+      "j": "abc",
+      "f": 1.5,
+      "g": "",
+      "source": "Client",
+      "expected": "REVIEW"
+    },
+    {
+      "check": "RANGE",
+      "j": 25,
+      "f": 10,
+      "g": 40,
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "RANGE",
+      "j": 10,
+      "f": 10,
+      "g": 40,
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "RANGE",
+      "j": 45,
+      "f": 10,
+      "g": 40,
+      "source": "Client",
+      "expected": "FAILS"
+    },
+    {
+      "check": "RANGE",
+      "j": 25,
+      "f": 10,
+      "g": "",
+      "source": "Client",
+      "expected": "REVIEW"
+    },
+    {
+      "check": "COVERS",
+      "j": "100 to 240",
+      "f": 100,
+      "g": 240,
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "COVERS",
+      "j": "90 to 260",
+      "f": 100,
+      "g": 240,
+      "source": "Client",
+      "expected": "EXCEEDS"
+    },
+    {
+      "check": "COVERS",
+      "j": "110 to 240",
+      "f": 100,
+      "g": 240,
+      "source": "Client",
+      "expected": "FAILS"
+    },
+    {
+      "check": "COVERS",
+      "j": 220,
+      "f": 220,
+      "g": "",
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "COVERS",
+      "j": "90 to 260",
+      "f": 220,
+      "g": "",
+      "source": "Client",
+      "expected": "EXCEEDS"
+    },
+    {
+      "check": "COVERS",
+      "j": "bad",
+      "f": 100,
+      "g": 240,
+      "source": "Client",
+      "expected": "REVIEW"
+    },
+    {
+      "check": "YESNO",
+      "j": "Yes",
+      "f": "Yes",
+      "g": "",
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "YESNO",
+      "j": "No",
+      "f": "No",
+      "g": "",
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "YESNO",
+      "j": "No",
+      "f": "Yes",
+      "g": "",
+      "source": "Client",
+      "expected": "FAILS"
+    },
+    {
+      "check": "YESNO",
+      "j": "Yes",
+      "f": "No",
+      "g": "",
+      "source": "Client",
+      "expected": "FAILS"
+    },
+    {
+      "check": "YESNO",
+      "j": "Yes",
+      "f": "No",
+      "g": "",
+      "source": "Reference",
+      "expected": "EXCEEDS"
+    },
+    {
+      "check": "YESNO",
+      "j": "Maybe",
+      "f": "Yes",
+      "g": "",
+      "source": "Client",
+      "expected": "REVIEW"
+    },
+    {
+      "check": "CONTAINS",
+      "j": "Windows 11 Pro",
+      "f": "windows",
+      "g": "",
+      "source": "Client",
+      "expected": "MEETS"
+    },
+    {
+      "check": "CONTAINS",
+      "j": "Android 14",
+      "f": "windows",
+      "g": "",
+      "source": "Client",
+      "expected": "REVIEW"
+    },
+    {
+      "check": "MANUAL",
+      "j": "Intel Core i7",
+      "f": "Intel Core i5",
+      "g": "",
+      "source": "Client",
+      "expected": "REVIEW"
+    },
+    {
+      "check": "NEW",
+      "j": "(see wording)",
+      "f": "(see wording)",
+      "g": "",
+      "source": "Client",
+      "expected": "REVIEW"
+    }
+  ],
+  "status_cases": [
+    {
+      "reviewed": true,
+      "unreviewed": 0,
+      "mand_fails": 0,
+      "review": 0,
+      "mand_ns": 0,
+      "fewest": null,
+      "expected": "FULLY COMPLIANT"
+    },
+    {
+      "reviewed": true,
+      "unreviewed": 2,
+      "mand_fails": 0,
+      "review": 0,
+      "mand_ns": 0,
+      "fewest": null,
+      "expected": "UNREVIEWED SPECS (2)"
+    },
+    {
+      "reviewed": true,
+      "unreviewed": 0,
+      "mand_fails": 1,
+      "review": 0,
+      "mand_ns": 0,
+      "fewest": 1,
+      "expected": "BEST AVAILABLE – MISSES 1 MANDATORY"
+    },
+    {
+      "reviewed": true,
+      "unreviewed": 0,
+      "mand_fails": 2,
+      "review": 0,
+      "mand_ns": 0,
+      "fewest": 1,
+      "expected": "PARTIAL – MISSES 2 MANDATORY"
+    },
+    {
+      "reviewed": true,
+      "unreviewed": 0,
+      "mand_fails": 1,
+      "review": 3,
+      "mand_ns": 2,
+      "fewest": null,
+      "expected": "PARTIAL – MISSES 1 MANDATORY"
+    },
+    {
+      "reviewed": true,
+      "unreviewed": 0,
+      "mand_fails": 0,
+      "review": 2,
+      "mand_ns": 1,
+      "fewest": null,
+      "expected": "REVIEW 2 ROWS"
+    },
+    {
+      "reviewed": true,
+      "unreviewed": 0,
+      "mand_fails": 0,
+      "review": 0,
+      "mand_ns": 3,
+      "fewest": null,
+      "expected": "COMPLIANT – 3 TO CONFIRM"
+    },
+    {
+      "reviewed": false,
+      "unreviewed": 0,
+      "mand_fails": 0,
+      "review": 0,
+      "mand_ns": 0,
+      "fewest": null,
+      "expected": "LIBRARY NOT REVIEWED"
+    },
+    {
+      "reviewed": false,
+      "unreviewed": 2,
+      "mand_fails": 0,
+      "review": 0,
+      "mand_ns": 0,
+      "fewest": null,
+      "expected": "LIBRARY NOT REVIEWED"
+    },
+    {
+      "reviewed": false,
+      "unreviewed": 0,
+      "mand_fails": 1,
+      "review": 0,
+      "mand_ns": 0,
+      "fewest": 1,
+      "expected": "LIBRARY NOT REVIEWED"
+    },
+    {
+      "reviewed": false,
+      "unreviewed": 0,
+      "mand_fails": 2,
+      "review": 0,
+      "mand_ns": 0,
+      "fewest": 1,
+      "expected": "LIBRARY NOT REVIEWED"
+    },
+    {
+      "reviewed": false,
+      "unreviewed": 0,
+      "mand_fails": 1,
+      "review": 3,
+      "mand_ns": 2,
+      "fewest": null,
+      "expected": "LIBRARY NOT REVIEWED"
+    },
+    {
+      "reviewed": false,
+      "unreviewed": 0,
+      "mand_fails": 0,
+      "review": 2,
+      "mand_ns": 1,
+      "fewest": null,
+      "expected": "LIBRARY NOT REVIEWED"
+    },
+    {
+      "reviewed": false,
+      "unreviewed": 0,
+      "mand_fails": 0,
+      "review": 0,
+      "mand_ns": 3,
+      "fewest": null,
+      "expected": "LIBRARY NOT REVIEWED"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "mandatory_first_reviewed",
+      "order": "Mandatory first",
+      "library_reviewed": true,
+      "scores": {
+        "exceeds": 1.0,
+        "meets": 1.0,
+        "equivalent": 0.75,
+        "clarify": 0.5,
+        "not stated": 0.25,
+        "fails": 0.0
+      },
+      "weights": {
+        "mandatory": 3.0,
+        "important": 2.0,
+        "optional": 1.0
+      },
+      "ranked": [
+        {
+          "rank": 1,
+          "model": "Delta",
+          "brand": "DeltaCo",
+          "score": 1.0,
+          "status": "UNREVIEWED SPECS (1)",
+          "mand_fails": 0,
+          "mand_ns": 0,
+          "fails": 0,
+          "not_stated": 0,
+          "review": 2,
+          "exceeds": 0,
+          "unreviewed": 1,
+          "mand_fail_items": [],
+          "fail_items": [],
+          "ns_items": [],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "REVIEW",
+              "overridden": false
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "model": "Alpha",
+          "brand": "Acme",
+          "score": 0.97222222,
+          "status": "REVIEW 1 ROWS",
+          "mand_fails": 0,
+          "mand_ns": 0,
+          "fails": 0,
+          "not_stated": 0,
+          "review": 1,
+          "exceeds": 4,
+          "unreviewed": 0,
+          "mand_fail_items": [],
+          "fail_items": [],
+          "ns_items": [],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "EQUIVALENT",
+              "overridden": true
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "model": "Beta",
+          "brand": "BetaCo",
+          "score": 0.38333333,
+          "status": "PARTIAL – MISSES 1 MANDATORY",
+          "mand_fails": 1,
+          "mand_ns": 1,
+          "fails": 3,
+          "not_stated": 1,
+          "review": 1,
+          "exceeds": 0,
+          "unreviewed": 0,
+          "mand_fail_items": [
+            "SB-B01 Input voltage"
+          ],
+          "fail_items": [
+            "SB-A02 Weight",
+            "SB-A03 Operating temperature",
+            "SB-B01 Input voltage (M)"
+          ],
+          "ns_items": [
+            "SB-C01 Wi-Fi (M)"
+          ],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "NOT STATED",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "CLARIFY",
+              "overridden": true
+            },
+            {
+              "id": "NEW-01",
+              "result": "N/A",
+              "overridden": true
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "model": "Gamma",
+          "brand": "GammaCo",
+          "score": 0.375,
+          "status": "PARTIAL – MISSES 3 MANDATORY",
+          "mand_fails": 3,
+          "mand_ns": 1,
+          "fails": 3,
+          "not_stated": 1,
+          "review": 1,
+          "exceeds": 1,
+          "unreviewed": 0,
+          "mand_fail_items": [
+            "SB-A01 Screen size",
+            "SB-B01 Input voltage",
+            "SB-D01 Operating system"
+          ],
+          "fail_items": [
+            "SB-A01 Screen size (M)",
+            "SB-B01 Input voltage (M)",
+            "SB-D01 Operating system (M)"
+          ],
+          "ns_items": [
+            "SB-C01 Wi-Fi (M)"
+          ],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "NOT STATED",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "FAILS",
+              "overridden": true
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "MEETS",
+              "overridden": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "score_first_custom_weights",
+      "order": "Score first",
+      "library_reviewed": true,
+      "scores": {
+        "exceeds": 1.0,
+        "meets": 1.0,
+        "equivalent": 0.8,
+        "clarify": 0.5,
+        "not stated": 0.25,
+        "fails": 0.0
+      },
+      "weights": {
+        "mandatory": 4.0,
+        "important": 2.0,
+        "optional": 1.0
+      },
+      "ranked": [
+        {
+          "rank": 1,
+          "model": "Delta",
+          "brand": "DeltaCo",
+          "score": 1.0,
+          "status": "UNREVIEWED SPECS (1)",
+          "mand_fails": 0,
+          "mand_ns": 0,
+          "fails": 0,
+          "not_stated": 0,
+          "review": 2,
+          "exceeds": 0,
+          "unreviewed": 1,
+          "mand_fail_items": [],
+          "fail_items": [],
+          "ns_items": [],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "REVIEW",
+              "overridden": false
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "model": "Alpha",
+          "brand": "Acme",
+          "score": 0.98181818,
+          "status": "REVIEW 1 ROWS",
+          "mand_fails": 0,
+          "mand_ns": 0,
+          "fails": 0,
+          "not_stated": 0,
+          "review": 1,
+          "exceeds": 4,
+          "unreviewed": 0,
+          "mand_fail_items": [],
+          "fail_items": [],
+          "ns_items": [],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "EQUIVALENT",
+              "overridden": true
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "model": "Beta",
+          "brand": "BetaCo",
+          "score": 0.38888889,
+          "status": "PARTIAL – MISSES 1 MANDATORY",
+          "mand_fails": 1,
+          "mand_ns": 1,
+          "fails": 3,
+          "not_stated": 1,
+          "review": 1,
+          "exceeds": 0,
+          "unreviewed": 0,
+          "mand_fail_items": [
+            "SB-B01 Input voltage"
+          ],
+          "fail_items": [
+            "SB-A02 Weight",
+            "SB-A03 Operating temperature",
+            "SB-B01 Input voltage (M)"
+          ],
+          "ns_items": [
+            "SB-C01 Wi-Fi (M)"
+          ],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "NOT STATED",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "CLARIFY",
+              "overridden": true
+            },
+            {
+              "id": "NEW-01",
+              "result": "N/A",
+              "overridden": true
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "model": "Gamma",
+          "brand": "GammaCo",
+          "score": 0.31818182,
+          "status": "PARTIAL – MISSES 3 MANDATORY",
+          "mand_fails": 3,
+          "mand_ns": 1,
+          "fails": 3,
+          "not_stated": 1,
+          "review": 1,
+          "exceeds": 1,
+          "unreviewed": 0,
+          "mand_fail_items": [
+            "SB-A01 Screen size",
+            "SB-B01 Input voltage",
+            "SB-D01 Operating system"
+          ],
+          "fail_items": [
+            "SB-A01 Screen size (M)",
+            "SB-B01 Input voltage (M)",
+            "SB-D01 Operating system (M)"
+          ],
+          "ns_items": [
+            "SB-C01 Wi-Fi (M)"
+          ],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "NOT STATED",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "FAILS",
+              "overridden": true
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "MEETS",
+              "overridden": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "unreviewed_library",
+      "order": "Mandatory first",
+      "library_reviewed": false,
+      "scores": {
+        "exceeds": 1.0,
+        "meets": 1.0,
+        "equivalent": 0.75,
+        "clarify": 0.5,
+        "not stated": 0.25,
+        "fails": 0.0
+      },
+      "weights": {
+        "mandatory": 3.0,
+        "important": 2.0,
+        "optional": 1.0
+      },
+      "ranked": [
+        {
+          "rank": 1,
+          "model": "Delta",
+          "brand": "DeltaCo",
+          "score": 1.0,
+          "status": "LIBRARY NOT REVIEWED",
+          "mand_fails": 0,
+          "mand_ns": 0,
+          "fails": 0,
+          "not_stated": 0,
+          "review": 2,
+          "exceeds": 0,
+          "unreviewed": 1,
+          "mand_fail_items": [],
+          "fail_items": [],
+          "ns_items": [],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "REVIEW",
+              "overridden": false
+            }
+          ]
+        },
+        {
+          "rank": 2,
+          "model": "Alpha",
+          "brand": "Acme",
+          "score": 0.97222222,
+          "status": "LIBRARY NOT REVIEWED",
+          "mand_fails": 0,
+          "mand_ns": 0,
+          "fails": 0,
+          "not_stated": 0,
+          "review": 1,
+          "exceeds": 4,
+          "unreviewed": 0,
+          "mand_fail_items": [],
+          "fail_items": [],
+          "ns_items": [],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "EQUIVALENT",
+              "overridden": true
+            }
+          ]
+        },
+        {
+          "rank": 3,
+          "model": "Beta",
+          "brand": "BetaCo",
+          "score": 0.38333333,
+          "status": "LIBRARY NOT REVIEWED",
+          "mand_fails": 1,
+          "mand_ns": 1,
+          "fails": 3,
+          "not_stated": 1,
+          "review": 1,
+          "exceeds": 0,
+          "unreviewed": 0,
+          "mand_fail_items": [
+            "SB-B01 Input voltage"
+          ],
+          "fail_items": [
+            "SB-A02 Weight",
+            "SB-A03 Operating temperature",
+            "SB-B01 Input voltage (M)"
+          ],
+          "ns_items": [
+            "SB-C01 Wi-Fi (M)"
+          ],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "NOT STATED",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "SB-D02",
+              "result": "CLARIFY",
+              "overridden": true
+            },
+            {
+              "id": "NEW-01",
+              "result": "N/A",
+              "overridden": true
+            }
+          ]
+        },
+        {
+          "rank": 4,
+          "model": "Gamma",
+          "brand": "GammaCo",
+          "score": 0.375,
+          "status": "LIBRARY NOT REVIEWED",
+          "mand_fails": 3,
+          "mand_ns": 1,
+          "fails": 3,
+          "not_stated": 1,
+          "review": 1,
+          "exceeds": 1,
+          "unreviewed": 0,
+          "mand_fail_items": [
+            "SB-A01 Screen size",
+            "SB-B01 Input voltage",
+            "SB-D01 Operating system"
+          ],
+          "fail_items": [
+            "SB-A01 Screen size (M)",
+            "SB-B01 Input voltage (M)",
+            "SB-D01 Operating system (M)"
+          ],
+          "ns_items": [
+            "SB-C01 Wi-Fi (M)"
+          ],
+          "cells": [
+            {
+              "id": "SB-A01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A02",
+              "result": "EXCEEDS",
+              "overridden": false
+            },
+            {
+              "id": "SB-A03",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-B01",
+              "result": "FAILS",
+              "overridden": false
+            },
+            {
+              "id": "SB-C01",
+              "result": "NOT STATED",
+              "overridden": false
+            },
+            {
+              "id": "SB-C02",
+              "result": "MEETS",
+              "overridden": false
+            },
+            {
+              "id": "SB-D01",
+              "result": "FAILS",
+              "overridden": true
+            },
+            {
+              "id": "SB-D02",
+              "result": "REVIEW",
+              "overridden": false
+            },
+            {
+              "id": "NEW-01",
+              "result": "MEETS",
+              "overridden": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

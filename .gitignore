@@ -1,0 +1,22 @@
+# Compliance Agent v2 – never committed
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+
+# v1 reference copy (read-only, for the agent only)
+reference/
+
+# Data never lives in the repo, but guard anyway
+*.db
+*.db-wal
+*.db-shm
+settings.toml
+.env
+~$*
+*.tmp
+FIRST_PROMPT.md
+Claude outputs/
+Compliance_Agent_Handoff.pdf

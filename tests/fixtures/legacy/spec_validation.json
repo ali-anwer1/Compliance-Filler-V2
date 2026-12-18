@@ -1,0 +1,1281 @@
+{
+  "library": [
+    {
+      "id": "TS-A01",
+      "section": "A Display",
+      "name": "Screen size",
+      "unit": "inch",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Diagonal in inches.",
+      "keywords": "screen; display; size",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A02",
+      "section": "A Display",
+      "name": "Resolution",
+      "unit": "lines (vertical)",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Vertical pixels.",
+      "keywords": "resolution; 4k; uhd",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A03",
+      "section": "A Display",
+      "name": "Camera resolution",
+      "unit": "MP",
+      "check": "MIN",
+      "priority": "Optional",
+      "look_for": "Camera megapixels.",
+      "keywords": "camera",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A04",
+      "section": "A Display",
+      "name": "Brightness",
+      "unit": "cd/m²",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Panel brightness.",
+      "keywords": "brightness; nits; cd/m2",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-A05",
+      "section": "A Display",
+      "name": "Contrast ratio",
+      "unit": "ratio",
+      "check": "MIN",
+      "priority": "Optional",
+      "look_for": "Contrast.",
+      "keywords": "contrast",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-B01",
+      "section": "B Physical",
+      "name": "Weight",
+      "unit": "kg",
+      "check": "MAX",
+      "priority": "Important",
+      "look_for": "Device weight.",
+      "keywords": "weight; weighs",
+      "exclude": "box; package*",
+      "mapping": ""
+    },
+    {
+      "id": "TS-B02",
+      "section": "B Physical",
+      "name": "Operating temperature",
+      "unit": "°C",
+      "check": "COVERS",
+      "priority": "Optional",
+      "look_for": "Range.",
+      "keywords": "operating temp*",
+      "exclude": "storage",
+      "mapping": ""
+    },
+    {
+      "id": "TS-B03",
+      "section": "B Physical",
+      "name": "Optimal humidity",
+      "unit": "%",
+      "check": "RANGE",
+      "priority": "Optional",
+      "look_for": "Humidity.",
+      "keywords": "humidity",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-C01",
+      "section": "C Audio",
+      "name": "Speaker output",
+      "unit": "W",
+      "check": "MIN",
+      "priority": "Optional",
+      "look_for": "Total speaker W.",
+      "keywords": "speaker*; audio",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-C02",
+      "section": "C Audio",
+      "name": "Microphone pickup",
+      "unit": "m",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Pickup range.",
+      "keywords": "pick*; mic*",
+      "exclude": "wireless; bluetooth",
+      "mapping": ""
+    },
+    {
+      "id": "TS-D01",
+      "section": "D Connectivity",
+      "name": "Wi-Fi version",
+      "unit": "version",
+      "check": "MIN",
+      "priority": "Important",
+      "look_for": "Wi-Fi 6=6, 6E=6.5.",
+      "keywords": "wi fi; wifi; wlan",
+      "exclude": "",
+      "mapping": "Wi-Fi 6E=6.5; Wi-Fi 6=6"
+    },
+    {
+      "id": "TS-D02",
+      "section": "D Connectivity",
+      "name": "Built-in camera",
+      "unit": "",
+      "check": "YESNO",
+      "priority": "Important",
+      "look_for": "Yes or No.",
+      "keywords": "camera; webcam",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-D03",
+      "section": "D Connectivity",
+      "name": "Operating system",
+      "unit": "",
+      "check": "CONTAINS",
+      "priority": "Important",
+      "look_for": "OS list.",
+      "keywords": "android; windows; os",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-E01",
+      "section": "E Power",
+      "name": "Battery capacity",
+      "unit": "mAh",
+      "check": "MIN",
+      "priority": "Optional",
+      "look_for": "Battery mAh.",
+      "keywords": "battery",
+      "exclude": "",
+      "mapping": ""
+    },
+    {
+      "id": "TS-E02",
+      "section": "E Power",
+      "name": "Standby note",
+      "unit": "",
+      "check": "MANUAL",
+      "priority": "Optional",
+      "look_for": "Notes.",
+      "keywords": "standby",
+      "exclude": "",
+      "mapping": ""
+    }
+  ],
+  "cases": [
+    {
+      "name": "standard_and_normalised_values",
+      "model": "TestPro 75",
+      "web": false,
+      "allow_no_quotes": false,
+      "pages": [
+        [
+          "TestPro 75 Datasheet",
+          "Display: 75 inch UHD 4K screen, Brightness: 450 nits, Contrast: 3,000:1",
+          "Built-in Camera: 3840 x 2160 resolution, yes webcam included",
+          "Weight: 42 kg (box weight: 52 kg)",
+          "Operating temperature: -20 C to 60 C",
+          "Operating humidity: 45 %",
+          "Speakers: 2 x 20 W stereo",
+          "Microphone pickup range: 8 m",
+          "Connectivity: Wi-Fi 6E wireless",
+          "Operating system: Android 14",
+          "Battery: 10,000 mAh, Standby: eco sleep mode"
+        ]
+      ],
+      "reply": {
+        "model": "TestPro 75",
+        "brand": "TestBrand",
+        "configuration": "",
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": "75",
+            "source": "p.1",
+            "quote": "Display: 75 inch",
+            "options": ""
+          },
+          {
+            "id": "TS-A02",
+            "value": "4K",
+            "source": "p.1",
+            "quote": "75 inch UHD 4K screen",
+            "options": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": "3840 x 2160",
+            "source": "p.1",
+            "quote": "Camera: 3840 x 2160",
+            "options": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": "450",
+            "source": "p.1 (nits to cd/m2)",
+            "quote": "Brightness: 450 nits",
+            "options": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": "3,000:1",
+            "source": "p.1",
+            "quote": "Contrast: 3,000:1",
+            "options": ""
+          },
+          {
+            "id": "TS-B01",
+            "value": "42",
+            "source": "p.1",
+            "quote": "Weight: 42 kg",
+            "options": ""
+          },
+          {
+            "id": "TS-B02",
+            "value": "-20 to 60",
+            "source": "p.1 converted range",
+            "quote": "Operating temperature: -20 C to 60 C",
+            "options": ""
+          },
+          {
+            "id": "TS-B03",
+            "value": "45",
+            "source": "p.1",
+            "quote": "Operating humidity: 45 %",
+            "options": ""
+          },
+          {
+            "id": "TS-C01",
+            "value": "40",
+            "source": "p.1",
+            "quote": "Speakers: 2 x 20 W",
+            "options": ""
+          },
+          {
+            "id": "TS-C02",
+            "value": "8",
+            "source": "p.1",
+            "quote": "Microphone pickup range: 8 m",
+            "options": ""
+          },
+          {
+            "id": "TS-D01",
+            "value": "6.5",
+            "source": "p.1",
+            "quote": "Connectivity: Wi-Fi 6E",
+            "options": ""
+          },
+          {
+            "id": "TS-D02",
+            "value": "Yes",
+            "source": "p.1",
+            "quote": "Built-in Camera: 3840 x 2160 resolution, yes webcam included",
+            "options": ""
+          },
+          {
+            "id": "TS-D03",
+            "value": "Android 14",
+            "source": "p.1",
+            "quote": "Operating system: Android 14",
+            "options": ""
+          },
+          {
+            "id": "TS-E01",
+            "value": "10,000",
+            "source": "p.1",
+            "quote": "Battery: 10,000 mAh",
+            "options": ""
+          },
+          {
+            "id": "TS-E02",
+            "value": "Eco sleep mode",
+            "source": "p.1",
+            "quote": "Standby: eco sleep mode",
+            "options": ""
+          }
+        ]
+      },
+      "expected": {
+        "brand": "TestBrand",
+        "ai_model_name": "TestPro 75",
+        "configuration": "",
+        "quote_checked": true,
+        "missing": [],
+        "dropped": [],
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": 75,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Display: 75 inch",
+            "options": ""
+          },
+          {
+            "id": "TS-A02",
+            "value": 2160,
+            "source": "p.1 (4K → 2160 (vertical lines))",
+            "review": "Pending",
+            "reasons": [
+              "number not in the quote"
+            ],
+            "quote": "75 inch UHD 4K screen",
+            "options": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": 8.3,
+            "source": "p.1 (3840 × 2160 = 8.3 MP)",
+            "review": "Pending",
+            "reasons": [
+              "number not in the quote"
+            ],
+            "quote": "Camera: 3840 x 2160",
+            "options": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": 450,
+            "source": "p.1 (nits to cd/m2)",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Brightness: 450 nits",
+            "options": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": 3000,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Contrast: 3,000:1",
+            "options": ""
+          },
+          {
+            "id": "TS-B01",
+            "value": 42,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Weight: 42 kg",
+            "options": ""
+          },
+          {
+            "id": "TS-B02",
+            "value": "-20 to 60",
+            "source": "p.1 converted range",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Operating temperature: -20 C to 60 C",
+            "options": ""
+          },
+          {
+            "id": "TS-B03",
+            "value": 45,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Operating humidity: 45 %",
+            "options": ""
+          },
+          {
+            "id": "TS-C01",
+            "value": 40,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Speakers: 2 x 20 W",
+            "options": ""
+          },
+          {
+            "id": "TS-C02",
+            "value": 8,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Microphone pickup range: 8 m",
+            "options": ""
+          },
+          {
+            "id": "TS-D01",
+            "value": 6.5,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Connectivity: Wi-Fi 6E",
+            "options": ""
+          },
+          {
+            "id": "TS-D02",
+            "value": "Yes",
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Built-in Camera: 3840 x 2160 resolution, yes webcam included",
+            "options": ""
+          },
+          {
+            "id": "TS-D03",
+            "value": "Android 14",
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Operating system: Android 14",
+            "options": ""
+          },
+          {
+            "id": "TS-E01",
+            "value": 10000,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Battery: 10,000 mAh",
+            "options": ""
+          },
+          {
+            "id": "TS-E02",
+            "value": "Eco sleep mode",
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Standby: eco sleep mode",
+            "options": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "quote_failures_keywords_exclude_and_web",
+      "model": "QuoteCheck 10",
+      "web": false,
+      "allow_no_quotes": false,
+      "pages": [
+        [
+          "QuoteCheck 10 Specs",
+          "Display: 65 inch screen",
+          "Package weight: 55 kg",
+          "Bluetooth wireless range: 10 m",
+          "Battery: 5000 mAh, Standby: long standby",
+          "USB-C 1 port; HDMI 2 ports"
+        ]
+      ],
+      "reply": {
+        "model": "QuoteCheck 10",
+        "brand": "Acme",
+        "configuration": "",
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": "65",
+            "source": "p.1",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-A02",
+            "value": "2160",
+            "source": "p.1",
+            "quote": "2160",
+            "options": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": "12",
+            "source": "WEB: https://example.com/spec",
+            "quote": "12 MP camera",
+            "options": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": "400",
+            "source": "p.1",
+            "quote": "Brightness 400 nits",
+            "options": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": "4000",
+            "source": "p.1",
+            "quote": "Display: 65 inch screen",
+            "options": ""
+          },
+          {
+            "id": "TS-B01",
+            "value": "55",
+            "source": "p.1",
+            "quote": "Package weight: 55 kg",
+            "options": ""
+          },
+          {
+            "id": "TS-B02",
+            "value": "0 to 40",
+            "source": "p.1",
+            "quote": "USB-C 1 port; HDMI 2 ports",
+            "options": ""
+          },
+          {
+            "id": "TS-B03",
+            "value": "50",
+            "source": "p.1",
+            "quote": "Display: 65 inch screen; Battery: 5000 mAh",
+            "options": ""
+          },
+          {
+            "id": "TS-C01",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-C02",
+            "value": "10",
+            "source": "p.1",
+            "quote": "Bluetooth wireless range: 10 m",
+            "options": ""
+          },
+          {
+            "id": "TS-D01",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D02",
+            "value": "No",
+            "source": "p.1",
+            "quote": "Display: 65 inch screen",
+            "options": ""
+          },
+          {
+            "id": "TS-D03",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-E01",
+            "value": "5000",
+            "source": "p.1",
+            "quote": "Battery: 5000 mAh",
+            "options": ""
+          },
+          {
+            "id": "TS-E02",
+            "value": "long standby",
+            "source": "p.1",
+            "quote": "Standby: long standby",
+            "options": ""
+          }
+        ]
+      },
+      "expected": {
+        "brand": "Acme",
+        "ai_model_name": "QuoteCheck 10",
+        "configuration": "",
+        "quote_checked": true,
+        "missing": [],
+        "dropped": [],
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": 65,
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "no quote given"
+            ],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-A02",
+            "value": 2160,
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "quote too short to check"
+            ],
+            "quote": "2160",
+            "options": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": 12,
+            "source": "WEB: https://example.com/spec",
+            "review": "Pending",
+            "reasons": [
+              "web source – open the link",
+              "web source but web search was off"
+            ],
+            "quote": "12 MP camera",
+            "options": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": 400,
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "quote not found in the PDF text"
+            ],
+            "quote": "Brightness 400 nits",
+            "options": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": 4000,
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "wrong attribute? the quote has none of the keywords (contrast)",
+              "number not in the quote"
+            ],
+            "quote": "Display: 65 inch screen",
+            "options": ""
+          },
+          {
+            "id": "TS-B01",
+            "value": 55,
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "wrong attribute? the quote mentions package*"
+            ],
+            "quote": "Package weight: 55 kg",
+            "options": ""
+          },
+          {
+            "id": "TS-B02",
+            "value": "0 to 40",
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "wrong attribute? the quote has none of the keywords (operating temp*)",
+              "number not in the quote"
+            ],
+            "quote": "USB-C 1 port; HDMI 2 ports",
+            "options": ""
+          },
+          {
+            "id": "TS-B03",
+            "value": 50,
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "wrong attribute? the quote has none of the keywords (humidity)",
+              "number not in the quote"
+            ],
+            "quote": "Display: 65 inch screen; Battery: 5000 mAh",
+            "options": ""
+          },
+          {
+            "id": "TS-C01",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-C02",
+            "value": 10,
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "wrong attribute? the quote has none of the keywords (pick*; mic*)",
+              "wrong attribute? the quote mentions wireless, bluetooth"
+            ],
+            "quote": "Bluetooth wireless range: 10 m",
+            "options": ""
+          },
+          {
+            "id": "TS-D01",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D02",
+            "value": "No",
+            "source": "p.1",
+            "review": "Pending",
+            "reasons": [
+              "value No – confirm the feature is really absent",
+              "wrong attribute? the quote has none of the keywords (camera; webcam)"
+            ],
+            "quote": "Display: 65 inch screen",
+            "options": ""
+          },
+          {
+            "id": "TS-D03",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-E01",
+            "value": 5000,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Battery: 5000 mAh",
+            "options": ""
+          },
+          {
+            "id": "TS-E02",
+            "value": "long standby",
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Standby: long standby",
+            "options": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "compact_hedged_config_hints_dups_and_missing",
+      "model": "LocalCompact 55",
+      "web": false,
+      "allow_no_quotes": false,
+      "pages": [
+        [
+          "LocalCompact 55 Sheet",
+          "Display: 55 inch 4K panel, Wi-Fi 6 supported",
+          "Available in 8 GB / 16 GB RAM, 5000 mAh battery",
+          "Camera: 13 MP webcam included",
+          "Microphone array picks up voice"
+        ]
+      ],
+      "reply": {
+        "model": "LocalCompact 55",
+        "brand": "LocalBrand",
+        "configuration": "16 GB option",
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": "55",
+            "page": 1,
+            "quote": "Display: 55 inch 4K panel",
+            "options": "43 inch"
+          },
+          {
+            "id": "TS-A01",
+            "value": "43",
+            "page": 1,
+            "quote": "Display: 55 inch 4K panel"
+          },
+          {
+            "id": "TS-A02",
+            "value": "Not stated"
+          },
+          {
+            "id": "TS-A03",
+            "value": "13",
+            "page": 1,
+            "quote": "Camera: 13 MP webcam included"
+          },
+          {
+            "id": "TS-A04",
+            "value": "400",
+            "page": 1,
+            "quote": "implied by management features"
+          },
+          {
+            "id": "TS-B01",
+            "value": "30",
+            "source_ignored": "",
+            "page": 1,
+            "quote": "approximate 30 kg"
+          },
+          {
+            "id": "TS-D01",
+            "value": "6",
+            "page": 1,
+            "quote": "Wi-Fi 6 supported"
+          },
+          {
+            "id": "TS-D02",
+            "value": "Not stated"
+          },
+          {
+            "id": "TS-E01",
+            "value": "Not stated",
+            "options": "5000 mAh"
+          },
+          {
+            "id": "TS-E02",
+            "value": "Not stated"
+          },
+          {
+            "id": "UNKNOWN-99",
+            "value": "foo",
+            "page": 1,
+            "quote": "bar"
+          }
+        ]
+      },
+      "expected": {
+        "brand": "LocalBrand",
+        "ai_model_name": "LocalCompact 55",
+        "configuration": "16 GB option",
+        "quote_checked": true,
+        "missing": [],
+        "dropped": [
+          "UNKNOWN-99",
+          "TS-A01 (duplicate, first value kept)"
+        ],
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": 55,
+            "source": "Page 1; options: 43 inch",
+            "review": "Pending",
+            "reasons": [
+              "the AI returned 2 values for this ID – first kept; other(s): 43"
+            ],
+            "quote": "Display: 55 inch 4K panel",
+            "options": "43 inch"
+          },
+          {
+            "id": "TS-A02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": 13,
+            "source": "Page 1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Camera: 13 MP webcam included",
+            "options": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": "Not stated",
+            "source": "AI value dropped – its own quote said it isn't stated",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-B01",
+            "value": 30,
+            "source": "Page 1",
+            "review": "Pending",
+            "reasons": [
+              "quote not found in the PDF text"
+            ],
+            "quote": "approximate 30 kg",
+            "options": ""
+          },
+          {
+            "id": "TS-B02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-B03",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-C01",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-C02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Pending",
+            "reasons": [
+              "Not stated, but the datasheet mentions pick, mic – check it isn't there"
+            ],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D01",
+            "value": 6,
+            "source": "Page 1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Wi-Fi 6 supported",
+            "options": ""
+          },
+          {
+            "id": "TS-D02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D03",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-E01",
+            "value": "Not stated",
+            "source": "options: 5000 mAh",
+            "review": "Pending",
+            "reasons": [
+              "options listed but none chosen – rule 9 says use the best one"
+            ],
+            "quote": "",
+            "options": "5000 mAh"
+          },
+          {
+            "id": "TS-E02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "conversion_flags_and_explained_hints",
+      "model": "ConvModel 86",
+      "web": false,
+      "allow_no_quotes": false,
+      "pages": [
+        [
+          "ConvModel 86 Sheet",
+          "Display: 86 inch screen, Brightness: 400 nits",
+          "Weight: 60 kg, Operating humidity: 50 %",
+          "Camera: built-in 48 MP camera"
+        ]
+      ],
+      "reply": {
+        "model": "ConvModel 86",
+        "brand": "ConvBrand",
+        "configuration": "",
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": "86",
+            "source": "p.1 converted from inches",
+            "quote": "Display: 86 inch screen",
+            "options": ""
+          },
+          {
+            "id": "TS-A02",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": "48",
+            "source": "p.1",
+            "quote": "Camera: built-in 48 MP camera",
+            "options": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": "400",
+            "source": "p.1 converted from nits to cd/m2",
+            "quote": "Brightness: 400 nits",
+            "options": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-B01",
+            "value": "60",
+            "source": "p.1 estimated weight",
+            "quote": "Weight: 60 kg",
+            "options": ""
+          },
+          {
+            "id": "TS-B02",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-B03",
+            "value": "50",
+            "source": "p.1 interpreted",
+            "quote": "Operating humidity: 50 %",
+            "options": ""
+          },
+          {
+            "id": "TS-C01",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-C02",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D01",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D02",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D03",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-E01",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-E02",
+            "value": "Not stated",
+            "source": "",
+            "quote": "",
+            "options": ""
+          }
+        ]
+      },
+      "expected": {
+        "brand": "ConvBrand",
+        "ai_model_name": "ConvModel 86",
+        "configuration": "",
+        "quote_checked": true,
+        "missing": [],
+        "dropped": [],
+        "rows": [
+          {
+            "id": "TS-A01",
+            "value": 86,
+            "source": "p.1 converted from inches",
+            "review": "Pending",
+            "reasons": [
+              "source says converted, but the number is unchanged from the datasheet – check the unit"
+            ],
+            "quote": "Display: 86 inch screen",
+            "options": ""
+          },
+          {
+            "id": "TS-A02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-A03",
+            "value": 48,
+            "source": "p.1",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Camera: built-in 48 MP camera",
+            "options": ""
+          },
+          {
+            "id": "TS-A04",
+            "value": 400,
+            "source": "p.1 converted from nits to cd/m2",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Brightness: 400 nits",
+            "options": ""
+          },
+          {
+            "id": "TS-A05",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-B01",
+            "value": 60,
+            "source": "p.1 estimated weight",
+            "review": "Pending",
+            "reasons": [
+              "conversion / interpretation"
+            ],
+            "quote": "Weight: 60 kg",
+            "options": ""
+          },
+          {
+            "id": "TS-B02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-B03",
+            "value": 50,
+            "source": "p.1 interpreted",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "Operating humidity: 50 %",
+            "options": ""
+          },
+          {
+            "id": "TS-C01",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-C02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D01",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-D03",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-E01",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          },
+          {
+            "id": "TS-E02",
+            "value": "Not stated",
+            "source": "",
+            "review": "Auto",
+            "reasons": [],
+            "quote": "",
+            "options": ""
+          }
+        ]
+      }
+    }
+  ]
+}
