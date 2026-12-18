@@ -10,8 +10,6 @@ winget install Python.Python.3.14
 
 Keep the default **tcl/tk and IDLE** component checked so the desktop window works.
 
----
-
 ## 2. Run the setup script
 
 Open PowerShell in the project folder and run:
@@ -33,8 +31,6 @@ If you move this folder later, refresh the shortcut with:
 powershell -ExecutionPolicy Bypass -File tools\make_shortcut.ps1
 ```
 
----
-
 ## 3. First start & data folder
 
 Double-click **Compliance Agent v2** on your Desktop (or run `.\.venv\Scripts\pythonw.exe "Compliance Agent.pyw"`).
@@ -43,14 +39,10 @@ On first launch, pick where to store your data. The default `C:\Compliance Agent
 
 The chosen path is saved per Windows user in `%APPDATA%\Compliance Agent\location.toml` and can be switched anytime via **Settings → Change data folder…**.
 
----
-
 ## 4. AI setup
 
 - **Cloud (OpenAI — recommended):** Open **Settings → Set API key…** and paste your key. It is saved in **Windows Credential Manager**, never in repo files, settings files, or logs.
 - **Local (Ollama — optional):** Install Ollama, pull a model (up to ~8B works comfortably on 16 GB RAM), and select it from the top-bar AI selector.
-
----
 
 ## 5. Importing v1 workbooks (optional)
 
@@ -61,8 +53,6 @@ If you already have Compliance Agent v1 category master or client `.xlsx` workbo
   ```powershell
   .\.venv\Scripts\python.exe -m compliance_agent import-legacy "path\to\master.xlsx"
   ```
-
----
 
 ## 6. Backing up and restoring your database
 

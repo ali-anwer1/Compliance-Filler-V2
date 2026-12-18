@@ -2,8 +2,6 @@
 
 Use this file to continue work on Compliance Agent v2 in a fresh chat without re-discovering Phases 0–7 and the Round 1–2 testing fixes.
 
----
-
 ## 1. Current State (2 Dec 2026)
 
 - **Branch & commits:** `main` (Phases 0–8 complete, including Round 1 & 2 fixes and "Project from a product" Steps 1–3).
@@ -21,8 +19,6 @@ Use this file to continue work on Compliance Agent v2 in a fresh chat without re
 - **Verification baseline:**
   - `.\.venv\Scripts\python.exe -m compliance_agent test` → **146+ tests pass** (0 failures, 0 errors, including all unit, parity, release-tool, and GUI model/Tk visibility tests; optional `pymupdf`/`openai`/`tkinter` tests skip cleanly with a reason when absent).
   - `.\.venv\Scripts\python.exe tools\check_publish.py` → **OK – nothing private found** (**0 errors, 0 warnings**).
-
----
 
 ## 2. Settled User Decisions & Key Implementation Details
 
@@ -45,8 +41,6 @@ Use this file to continue work on Compliance Agent v2 in a fresh chat without re
    - **Soft-delete uniqueness:** `products` and `projects` use partial unique indexes (`WHERE deleted_at IS NULL`) with `COLLATE NOCASE`.
    - **Review enum:** `spec_values.review` uses `'auto' | 'auto_config' | 'pending' | 'ok'`; `validate.specs.legacy_review_label()` maps to v1 labels (`Auto`, `Auto (config)`, `Pending`, `OK`).
 
----
-
 ## 3. Existing Package Map (`Compliance Agent.pyw` & `src/compliance_agent/`)
 
 - Entry points: `Compliance Agent.pyw` (no-console Windows launcher), `src/compliance_agent/__main__.py` (`gui` + CLI commands)
@@ -65,8 +59,6 @@ Use this file to continue work on Compliance Agent v2 in a fresh chat without re
 - Docs: `README.md`, `docs/guides/{setup,how-it-works,limitations,commands,developers,testing-guide,testing-guide-cmd}.md, docs/prompts-and-handoffs/{SPEC,HANDOFF,HANDOFF_Testing,TEST_FINDINGS}.md`
 - Tools & tests: `tools/{setup.ps1,make_shortcut.ps1,make_icon.py,check_publish.py,benchmark_scale.py}`, `tests/{helpers,test_*}.py`, `tests/fixtures/legacy/{spec_validation,client_validation,ranking}.json`
 
----
-
 ## 4. Phase 7 Desktop GUI Summary & Remaining Follow-Ups
 
 Phase 7 (Steps 7.0–7.8) is complete on `main`:
@@ -78,8 +70,6 @@ Phase 7 (Steps 7.0–7.8) is complete on `main`:
   - `R2-03`: 300×95 scale benchmark (`tools/benchmark_scale.py`) takes ~22.7 s for internal compliance export and ~31.3 s for catalogue export due to per-cell openpyxl styling; optimization options reported for user decision.
   - Remaining Round 2 manual GUI checks listed under "Not tested in round 2" and minor items (`G-03`, `G-05`, `G-06`, `B-07`, `B-16`) left open unless requested.
 
----
-
 ## 5. Rules & Verification Commands
 
 - Follow `AGENTS.md`: **one screen at a time** (plan → wait for user approval → build → verify → short report), never edit `reference/`, no live AI calls (`mock` + fakes only), no `print`/`input`/`sys.exit` in `src/` outside `ConsoleUI`/`__main__.py` (GUI uses `TkUI`), small commits, no personal names/emails/paths.
@@ -89,8 +79,6 @@ Phase 7 (Steps 7.0–7.8) is complete on `main`:
   .\.venv\Scripts\python.exe -m compliance_agent test
   .\.venv\Scripts\python.exe tools\check_publish.py
   ```
-
----
 
 ## 6. Opening Prompt for the New Chat
 

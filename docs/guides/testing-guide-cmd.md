@@ -19,8 +19,6 @@ Notes:
 - The attribute IDs in section 4B are examples. Take real IDs from your Library export (B-10).
 - CLI stdout/stderr now configure UTF-8 automatically, so redirecting output (`> log.txt 2>&1`) works without setting `PYTHONIOENCODING`.
 
----
-
 ## 0. Use a separate test folder
 
 ```bat

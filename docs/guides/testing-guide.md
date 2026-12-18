@@ -4,8 +4,6 @@
 
 Run all commands from the repository root in PowerShell using the virtual environment Python (`.venv`).
 
----
-
 ## 0. Use a Separate Test Folder First
 
 To keep test runs separate from any real data folder, point `COMPLIANCE_AGENT_DATA_DIR` to a temporary test folder for your current PowerShell window (so you don't need `--data-dir` on every command):
@@ -16,8 +14,6 @@ $PY = ".\.venv\Scripts\python.exe"
 ```
 
 When you close PowerShell, this environment variable disappears automatically.
-
----
 
 ## 1. Initialize the Test Folder & Check AI Setup
 
@@ -38,8 +34,6 @@ When you close PowerShell, this environment variable disappears automatically.
     $env:OPENAI_API_KEY = "sk-..."
     ```
   - Or test locally with Ollama by adding `--profile local` to AI commands (`new-category`, `specs`, `client`).
-
----
 
 ## 2A. Shortcut: Import Existing v1 Workbooks (`import-legacy`)
 
@@ -62,8 +56,6 @@ If you already have working v1 Excel workbooks (a category master and any client
    & $PY -m compliance_agent export compliance --category <slug> "<project name>"
    ```
 
----
-
 ## 2. Create a Category & Review Its Library (From Scratch)
 
 1. Put **1 to 5 sample product datasheet PDFs** in:
@@ -84,8 +76,6 @@ If you already have working v1 Excel workbooks (a category master and any client
    & $PY -m compliance_agent library --category smartboard --mark-reviewed
    ```
 
----
-
 ## 3. Import Product Datasheets (`specs`)
 
 1. Put your candidate product datasheet PDFs into `C:\ComplianceAgentDemo\datasheets\smartboard\` (each file name becomes the product model name, e.g. `Model-A.pdf` → `Model-A`).
@@ -101,8 +91,6 @@ If you already have working v1 Excel workbooks (a category master and any client
    & $PY -m compliance_agent export catalogue --category smartboard
    ```
    Open the catalogue `.xlsx` to inspect `Products`, `Product Specs` (verbatim quotes, pages, review flags), `Specs Matrix`, and `Library`.
-
----
 
 ## 4. Create a Client Project
 
@@ -141,8 +129,6 @@ Export the project's requirements to Excel anytime:
 & $PY -m compliance_agent export requirements --category smartboard "Demo Tender"
 ```
 
----
-
 ## 5. Rank Products (`rank`)
 
 ```powershell
@@ -153,8 +139,6 @@ Export the project's requirements to Excel anytime:
 - Prints the ranked table on screen (`Rank`, `Model`, `Score`, `Status`, `M-fail`, `NotSt`, `Review`), warns if any `CHECK:` rows are still open, and saves a snapshot in SQLite plus a CSV in `C:\ComplianceAgentDemo\logs\rank\...`.
 - Products where every scorable row is `REVIEW` show a provisional score (`*`, scored as `NOT STATED` = 0.25) with an explanatory note.
 - `--order` and `--top` save onto the project so subsequent `rank` calls keep them; pass `--dry-run` for a one-off comparison (`--order "Score first"` vs the default `"Mandatory first"`).
-
----
 
 ## 6. Export & Inspect the Excel Workbooks (`export`)
 
@@ -173,8 +157,6 @@ Open both `.xlsx` files in `C:\ComplianceAgentDemo\exports\smartboard\<project>\
   - No verbatim datasheet quotes, no internal sheets, and no internal reviewer override notes.
 - **Internal compliance workbook (`*_compliance_*.xlsx`)**
   - Contains 4 tabs: `Ranking` (all ranked products + run stamp + banners if stale or if `CHECK:` rows are still open), `Compliance` (full reasons including override notes), `Evidence` (verbatim quotes, sources, pages, review status), and `Changes` (audit trail).
-
----
 
 ## 7. Testing the Desktop GUI (and Optional CLI Override Test)
 
@@ -218,8 +200,6 @@ If you want to test overrides and the stale-snapshot guard from PowerShell witho
 & $PY -m compliance_agent rank --category smartboard "Demo Tender"
 & $PY -m compliance_agent export client-report --category smartboard "Demo Tender"
 ```
-
----
 
 ## 8. Other Useful Commands
 

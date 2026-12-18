@@ -4,8 +4,6 @@ Compare candidate products against client requirements and export clean complian
 
 All data lives in a local SQLite database (`compliance.db`) outside this folder. AI is used only to read datasheets and map requirement text; every PASS / FAIL / REVIEW result and product rank comes from deterministic Python rules.
 
----
-
 ## Quick start (Windows)
 
 1. Install **Python 3.11 or newer** (keep **tcl/tk** checked in the installer).
@@ -18,8 +16,6 @@ All data lives in a local SQLite database (`compliance.db`) outside this folder.
 4. Pick a data folder on first launch (`C:\Compliance Agent Data` is recommended — avoid OneDrive folders) and add your OpenAI key under **Settings → Set API key…** (or pick a local Ollama model).
 
 See [Setup](docs/guides/setup.md) if you hit any issue or want to import v1 workbooks.
-
----
 
 ## Everyday workflow
 
@@ -34,8 +30,6 @@ See [Setup](docs/guides/setup.md) if you hit any issue or want to import v1 work
    - Run **Rank**, check `Why?` reasons or apply project overrides if needed.
    - Export the **Client report** or internal **Compliance sheet** (keep Excel closed while exporting).
 
----
-
 ## Where your data lives
 
 Everything you import, create, or export is stored in your chosen data folder (default `C:\Compliance Agent Data`), separate from the code folder:
@@ -45,8 +39,6 @@ Everything you import, create, or export is stored in your chosen data folder (d
 - `exports\` — exported `.xlsx` workbooks (`exports\<category>\<project>\`).
 - `settings.toml` and `cache\` — settings and cached AI replies.
 
----
-
 ## Short guides
 
 - [Setup](docs/guides/setup.md) — Python install, one-step setup, Desktop shortcut, API key / Ollama, v1 import
@@ -55,8 +47,6 @@ Everything you import, create, or export is stored in your chosen data folder (d
 - [CLI commands](docs/guides/commands.md) — one-page command-line cheat sheet
 - [Developers](docs/guides/developers.md) — repo layout, architecture rules, tests, privacy check
 
----
-
-## Disclaimer
+## AI Disclaimer
 
 This program was built with the help of AI coding assistants. A person directed the design, reviewed the changes and tested the program, but some code and documentation were written by AI. Check its results, and always review flagged rows before you send a compliance sheet to a client.

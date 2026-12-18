@@ -161,8 +161,6 @@ C13 scale. Covered partly by the unit tests and by section B; C5 and C13 are exp
 | C8-04 | typed priority | typed requirement with blank priority | D41 (Important) or Library default – document which | Takes the Library default priority (Optional in the test). Reasonable, but not documented; D41 "Important" applies to client mapping only | C | fixed (4330eb5) |
 | C2-01 | database busy | Held a write lock in one connection, ran `rank` from another process | clear message ("the database is in use by another window/command – try again"), exit 1 | After the 5 s busy_timeout: raw traceback `sqlite3.OperationalError: database is locked` from `BEGIN IMMEDIATE`. In the GUI this will surface as a crash. Catch it in `db.transaction`/CLI and raise `UserError` | B | fixed (a04457a) |
 
----
-
 ## Round 2 – C8-01 fix and Phase 7 GUI (1 Dec 2026, commit `57c8384`)
 
 Plan: `docs/prompts-and-handoffs/HANDOFF_Retest.md` section 4, high-risk checks first. Same severities and status values as above.

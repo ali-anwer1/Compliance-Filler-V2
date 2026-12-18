@@ -11,8 +11,6 @@ every v2 feature **before Phase 7 (GUI) starts**.
 > of the handoff – and record findings. Don't change `src\` unless I say so. Start with section 5.A (baseline), then
 > tell me the plan for the rest.
 
----
-
 ## 1. What happened in the earlier chat
 
 - **v1** (`<v1-repo>`, the "Compliance Agent" window, Excel-based) was reviewed for
